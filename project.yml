@@ -1,0 +1,21 @@
+name: AndroidEmulator
+options:
+  bundleIdPrefix: dev.romastudio
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  AndroidEmulator:
+    type: application
+    platform: iOS
+    sources:
+      - path: AndroidEmulator
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.romastudio.androidemulator
+        PRODUCT_NAME: Android Emulator
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_CFBundleDisplayName: Android Emulator
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGNING_ALLOWED: NO
